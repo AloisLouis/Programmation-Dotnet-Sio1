@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\alouis\\source\\repos\\Programmation-Dotnet-Sio1\\chapitre7-procedures-fonctions\\ConsoleApp_ProjetPuissance4\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{033A2CE6-D1DB-4D07-9368-6EDDCAF096F9}|ConsoleApp_ProjetPuissance4\\ConsoleApp_ProjetPuissance4.csproj|c:\\users\\alouis\\source\\repos\\programmation-dotnet-sio1\\chapitre7-procedures-fonctions\\consoleapp_projetpuissance4\\consoleapp_projetpuissance4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{033A2CE6-D1DB-4D07-9368-6EDDCAF096F9}|ConsoleApp_ProjetPuissance4\\ConsoleApp_ProjetPuissance4.csproj|solutionrelative:consoleapp_projetpuissance4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0EF52C50-1A12-2563-2569-7784009B8A93}|ConsoleApp_ProjetPuissance4\\ConsoleApp_ProjetPuissance4.csproj|c:\\users\\alouis\\source\\repos\\programmation-dotnet-sio1\\chapitre7-procedures-fonctions\\consoleapp_projetpuissance4\\consoleapp_projetpuissance4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EF52C50-1A12-2563-2569-7784009B8A93}|ConsoleApp_ProjetPuissance4\\ConsoleApp_ProjetPuissance4.csproj|solutionrelative:consoleapp_projetpuissance4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -24,7 +24,7 @@
               "RelativeDocumentMoniker": "ConsoleApp_ProjetPuissance4\\Program.cs",
               "ToolTip": "C:\\Users\\alouis\\source\\repos\\Programmation-Dotnet-Sio1\\chapitre7-procedures-fonctions\\ConsoleApp_ProjetPuissance4\\ConsoleApp_ProjetPuissance4\\Program.cs",
               "RelativeToolTip": "ConsoleApp_ProjetPuissance4\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowCoAAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T14:37:23.595Z",
               "EditorCaption": "",
