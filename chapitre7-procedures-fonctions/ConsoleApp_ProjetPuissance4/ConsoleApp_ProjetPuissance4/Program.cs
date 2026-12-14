@@ -1,0 +1,47 @@
+﻿namespace ConsoleApp_ProjetPuissance4
+{
+    internal class Program
+    {
+        // Initialise le plateau de jeu
+        static void NewGame(int[,] tab)
+        {
+            int[,] gameTab = new int[6,7];
+            for (int i = 0; i < 6; i++)
+            {
+                for (int j = 0; j < 7; j++)
+                {
+                    gameTab[i, j] = 0;
+                }
+            }
+        }
+
+        // Convertit un numéro de joueur en représentation du pion
+        static char PlayerToChar(int player)
+        {
+            if (player == 1)
+            {
+                return 'O';
+            }
+            else if (player == 2)
+            {
+                return 'X';
+            }
+            else
+            {
+                return '&';
+            }
+        }
+
+        static void Main(string[] args)
+        {
+            /*int[,] gameTab = new int[6, 7];
+            for (int i = 0; i < 6; i++)
+            {
+                for (int j = 0; j < 7; j++)
+                {
+                    gameTab[i, j] = 0;
+                }
+            }*/
+        }
+    }
+}
