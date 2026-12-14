@@ -32,6 +32,7 @@
             }
         }
 
+        // Affiche le plateau de jeu
         static void DisplayGame(int[,] tab)
         {
             for (int i = 0; i < 6; i++)
@@ -46,6 +47,19 @@
             }
             Console.WriteLine("+---+---+---+---+---+---+---+");
             Console.WriteLine("  1   2   3   4   5   6   7");
+        }
+
+        // Passe au joueur suivant
+        static int NextPlayer(int player)
+        {
+            if (player == 1)
+            {
+                return 2;
+            }
+            else
+            {
+                return 1;
+            }
         }
 
         static void Main(string[] args)
