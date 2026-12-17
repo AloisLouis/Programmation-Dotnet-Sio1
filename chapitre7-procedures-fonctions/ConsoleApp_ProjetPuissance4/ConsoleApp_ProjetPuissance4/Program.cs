@@ -62,6 +62,19 @@
             }
         }
 
+        // Renvoie vrai si une colonne est pleine
+        static bool IsFull(int[,] tab, int colonne)
+        {
+        for (int i = 0; i< 6; i++)
+            {
+                if (tab[i, colonne] == 0)
+                {
+                    return false;
+                }
+            }
+            return true; 
+        }
+
         static void Main(string[] args)
         {
             int[,] gameTab = new int[6, 7];
