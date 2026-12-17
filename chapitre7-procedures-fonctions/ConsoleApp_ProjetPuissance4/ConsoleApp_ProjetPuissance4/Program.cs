@@ -202,6 +202,18 @@
             }
         }
 
+        static bool IsGridFull(int[,] gameTab)
+        {
+            if (IsFull(gameTab, 0) && IsFull(gameTab, 1) && IsFull(gameTab, 2) && IsFull(gameTab, 3) && IsFull(gameTab, 4) && IsFull(gameTab, 5) && IsFull(gameTab, 6))
+            {
+                return true;
+            }
+            else
+            {
+                return false;
+            }
+        }
+
         static void Main(string[] args)
         {
             int[,] gameTab = new int[6, 7];
@@ -220,10 +232,19 @@
                 }
                 PlayColumn(gameTab, colonne, player);
                 player = NextPlayer(player);
-            } while (Win(gameTab) is false);
-            Console.Clear();
-            DisplayGame(gameTab);
-            Console.WriteLine("Félicitations, joueur {0}", NextPlayer(player));
+            } while (Win(gameTab) is false && IsGridFull(gameTab) is false);
+            if (IsGridFull(gameTab))
+            {
+                Console.Clear();
+                DisplayGame(gameTab);
+                Console.WriteLine("Match nul !");
+            }
+            else
+            {
+                Console.Clear();
+                DisplayGame(gameTab);
+                Console.WriteLine("Félicitations, joueur {0}", NextPlayer(player));
+            }
         }
     }
 }
